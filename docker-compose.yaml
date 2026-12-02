@@ -382,7 +382,7 @@ services:
       start_period: 30s
 
   plex:
-    image: linuxserver/plex:1.43.5
+    image: linuxserver/plex:1.43.6
     container_name: plex
     restart: unless-stopped
     volumes:
