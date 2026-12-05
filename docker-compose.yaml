@@ -498,7 +498,7 @@ services:
       start_period: 30s
 
   homarr:
-    image: ghcr.io/homarr-labs/homarr:v2.15.0
+    image: ghcr.io/homarr-labs/homarr:v2.16.0
     container_name: homarr
     restart: unless-stopped
     ports:
