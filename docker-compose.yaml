@@ -323,7 +323,7 @@ services:
         condition: service_healthy
 
   soulsync:
-    image: boulderbadgedad/soulsync:3.7.1
+    image: boulderbadgedad/soulsync:3.7.2
     container_name: soulsync
     restart: unless-stopped
     init: true
