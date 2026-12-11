@@ -270,7 +270,7 @@ services:
       start_period: 30s
 
   lidarr:
-    image: linuxserver/lidarr:3.1.6
+    image: linuxserver/lidarr:8.1.2135
     container_name: lidarr
     restart: unless-stopped
     volumes:
