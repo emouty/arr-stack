@@ -79,7 +79,7 @@ services:
       start_period: 10s
 
   gluetun:
-    image: qmcgaw/gluetun:v3.41.3
+    image: qmcgaw/gluetun:v3.41.4
     container_name: gluetun
     restart: always
     cap_add:
